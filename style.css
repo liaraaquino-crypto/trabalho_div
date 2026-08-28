@@ -1,0 +1,57 @@
+#SantanadoMatos {
+    background-color: antiquewhite;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+
+#secao {
+    display: flex;
+    padding: 20px;
+}
+
+#Pontosturisticos {
+    width: 200px;
+    background-color:  rgb(255, 215, 253);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(red, green, blue, alpha);
+}
+
+#Pontosturisticos ul {
+    list-style: circle;
+}
+
+#Pontosturisticos li {
+    margin-bottom: 10px;
+}
+
+#CoracaodoRN {
+    flex: 1;
+    background-color:  rgb(255, 215, 253);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(red, green, blue, alpha); 
+}
+#balneario{
+ flex: 1;
+    background-color:  rgb(255, 215, 253);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(red, green, blue, alpha); 
+}
+#igrejamatriz{
+flex: 1;
+    background-color:  rgb(255, 215, 253);
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(red, green, blue, alpha); 
+}
+img{
+    width: 150px;
+    align-self: normal;
+
+}
